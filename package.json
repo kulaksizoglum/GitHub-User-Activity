@@ -1,0 +1,16 @@
+{
+  "name": "github-activity",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "bin": {
+    "github-activity": "./src/index.js"
+  }
+}
